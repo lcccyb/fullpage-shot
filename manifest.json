@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "一键整页长截图",
+  "version": "1.4.0",
+  "description": "点击按钮或按快捷键，把当前网页保存为一张完整的长图（PNG）。",
+  "permissions": ["debugger", "tabs", "downloads"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "整页长截图（Ctrl+Shift+Y）"
+  },
+  "commands": {
+    "capture-full-page": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "截取当前网页整页长图"
+    }
+  }
+}
